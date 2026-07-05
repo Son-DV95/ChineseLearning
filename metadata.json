@@ -1,0 +1,11 @@
+{
+  "name": "Học Tiếng Trung Toàn Diện",
+  "description": "Ứng dụng tự học tiếng Trung thông minh tích hợp AI sửa phát âm, tra từ điển camera, lộ trình ôn luyện HSK, flashcard thông minh, và luyện viết chữ Hán.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
